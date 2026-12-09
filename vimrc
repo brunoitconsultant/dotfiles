@@ -70,4 +70,4 @@ augroup TransparentBackground
   autocmd VimEnter,ColorScheme,BufWinEnter,FileType * call ClearBackgrounds()
 augroup END
 
-autocmd FileType c syntax keyword cType c8 u8 u16 u32 u64 i8 i16 i32 i64 f32 f64
+autocmd FileType c syntax keyword cType b8 c8 u8 u16 u32 u64 i8 i16 i32 i64 f32 f64
